@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+html, body {
+  background-color: #020617;
+  color: #e2e8f0;
+}
+
+/* range slider styling for the dark engineering theme */
+input[type='range'] {
+  appearance: none;
+  background: linear-gradient(to right, #f97316, #f97316) no-repeat, #334155;
+  background-size: var(--range-fill, 50%) 4px;
+  border-radius: 9999px;
+  height: 4px;
+}
+input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 9999px;
+  background: #f97316;
+  border: 2px solid #0f172a;
+  box-shadow: 0 0 6px rgba(249, 115, 22, 0.6);
+  cursor: pointer;
+}
+input[type='range']::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  border-radius: 9999px;
+  background: #f97316;
+  border: 2px solid #0f172a;
+  cursor: pointer;
+}
+
+/* KaTeX tuning for dark background */
+.katex {
+  color: #e2e8f0;
+  font-size: 1em;
+}
+.katex-display {
+  margin: 0.25em 0;
+}
+
+/* thin scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}

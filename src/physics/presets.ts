@@ -1,0 +1,143 @@
+/**
+ * MechForge Studio — Engineering Presets
+ * Four fully-specified reference powertrains spanning NA economy to
+ * twin-turbo grand touring.
+ */
+import type { EnginePreset } from '../types/engineering';
+
+export const PRESETS: readonly EnginePreset[] = [
+  {
+    id: 'eco12-na',
+    name: '1.2L Eco NA',
+    tagline: 'Naturally aspirated 3-cyl economy unit — high CR, long rod',
+    engine: {
+      bore: 71.0,
+      stroke: 81.5,
+      conrodLength: 136.0,
+      cylinders: 3,
+      compressionRatio: 12.4,
+      redlineRpm: 6600,
+      idleRpm: 800,
+      fuel: 'Gasoline',
+      aspiration: 'NaturallyAspirated',
+    },
+    turbo: {
+      boostPressureRatio: 1.0,
+      compressorEfficiency: 0.74,
+      intercoolerEffectiveness: 0.0,
+      ambientTempC: 22,
+      shaftSpeedKrpm: 0,
+    },
+    drivetrain: {
+      gearRatios: [3.85, 2.13, 1.36, 1.03, 0.81],
+      finalDrive: 4.1,
+      drivetrainEfficiency: 0.92,
+      tireRadius: 0.29,
+      vehicleMass: 1080,
+      dragCoefficient: 0.31,
+      frontalArea: 2.12,
+      rollingResistance: 0.011,
+    },
+  },
+  {
+    id: 'vgs25-diesel',
+    name: '2.5L VGS Turbo Diesel',
+    tagline: 'Variable-geometry single-turbo diesel — low-end torque monster',
+    engine: {
+      bore: 89.0,
+      stroke: 100.0,
+      conrodLength: 155.0,
+      cylinders: 4,
+      compressionRatio: 16.5,
+      redlineRpm: 4800,
+      idleRpm: 750,
+      fuel: 'Diesel',
+      aspiration: 'Turbocharged',
+    },
+    turbo: {
+      boostPressureRatio: 2.15,
+      compressorEfficiency: 0.72,
+      intercoolerEffectiveness: 0.78,
+      ambientTempC: 25,
+      shaftSpeedKrpm: 160,
+    },
+    drivetrain: {
+      gearRatios: [4.17, 2.34, 1.52, 1.14, 0.87, 0.69],
+      finalDrive: 3.55,
+      drivetrainEfficiency: 0.9,
+      tireRadius: 0.335,
+      vehicleMass: 1850,
+      dragCoefficient: 0.36,
+      frontalArea: 2.75,
+      rollingResistance: 0.013,
+    },
+  },
+  {
+    id: 'track20-turbo',
+    name: '2.0L Track Turbo',
+    tagline: 'High-boost inline-four — circuit-bred powerband to 7,600 rpm',
+    engine: {
+      bore: 86.0,
+      stroke: 86.0,
+      conrodLength: 139.5,
+      cylinders: 4,
+      compressionRatio: 9.8,
+      redlineRpm: 7600,
+      idleRpm: 900,
+      fuel: 'E85',
+      aspiration: 'Turbocharged',
+    },
+    turbo: {
+      boostPressureRatio: 2.45,
+      compressorEfficiency: 0.76,
+      intercoolerEffectiveness: 0.85,
+      ambientTempC: 28,
+      shaftSpeedKrpm: 185,
+    },
+    drivetrain: {
+      gearRatios: [3.36, 2.19, 1.61, 1.21, 0.97, 0.76],
+      finalDrive: 3.9,
+      drivetrainEfficiency: 0.93,
+      tireRadius: 0.31,
+      vehicleMass: 1340,
+      dragCoefficient: 0.33,
+      frontalArea: 2.05,
+      rollingResistance: 0.012,
+    },
+  },
+  {
+    id: 'gt30-twin',
+    name: '3.0L Twin-Turbo GT',
+    tagline: 'Twin-turbo V6 grand tourer — 400+ kW cross-country missile',
+    engine: {
+      bore: 88.5,
+      stroke: 81.0,
+      conrodLength: 147.0,
+      cylinders: 6,
+      compressionRatio: 9.5,
+      redlineRpm: 7200,
+      idleRpm: 700,
+      fuel: 'Gasoline',
+      aspiration: 'TwinTurbo',
+    },
+    turbo: {
+      boostPressureRatio: 2.1,
+      compressorEfficiency: 0.78,
+      intercoolerEffectiveness: 0.82,
+      ambientTempC: 20,
+      shaftSpeedKrpm: 175,
+    },
+    drivetrain: {
+      gearRatios: [3.92, 2.46, 1.79, 1.35, 1.06, 0.84],
+      finalDrive: 3.45,
+      drivetrainEfficiency: 0.94,
+      tireRadius: 0.325,
+      vehicleMass: 1720,
+      dragCoefficient: 0.29,
+      frontalArea: 2.18,
+      rollingResistance: 0.011,
+    },
+  },
+] as const;
+
+export default PRESETS;
